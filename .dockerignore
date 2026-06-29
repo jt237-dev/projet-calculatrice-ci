@@ -1,0 +1,5 @@
+node_modules
+*.test.js
+build-info.txt
+Jenkinsfile
+.git
